@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Remboursement</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#6a0dad,#c77dff);
+    color:white;
+}
+
+/* Haut de page */
+.top-cards{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    padding:20px;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.secure-text{
+    text-align:center;
+    font-size:14px;
+    margin-bottom:20px;
+}
+
+/* Bannière */
+.hero{
+    width:100%;
+    background:black;
+    padding:20px;
+    text-align:center;
+    position:relative;
+}
+
+.hero h1{
+    font-size:42px;
+    margin-top:30px;
+}
+
+.hero p{
+    margin-top:10px;
+}
+
+.slider{
+    margin-top:20px;
+    overflow:hidden;
+    white-space:nowrap;
+}
+
+.slider span{
+    display:inline-block;
+    animation:slide 12s linear infinite;
+    font-size:24px;
+}
+
+@keyframes slide{
+    from{transform:translateX(100%);}
+    to{transform:translateX(-100%);}
+}
+
+/* Formulaire */
+.container{
+    max-width:900px;
+    margin:40px auto;
+    background:rgba(0,0,0,.35);
+    padding:25px;
+    border-radius:20px;
+}
+
+.container h2{
+    margin-bottom:10px;
+}
+
+.small{
+    font-size:13px;
+    color:#f0f0f0;
+    margin-bottom:25px;
+}
+
+.form-group{
+    margin-bottom:15px;
+}
+
+label{
+    display:block;
+    margin-bottom:5px;
+}
+
+input,select{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+}
+
+.send-btn{
+    width:100%;
+    padding:15px;
+    background:black;
+    color:white;
+    border:none;
+    border-radius:12px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+/* Témoignages */
+.testimonials{
+    max-width:1100px;
+    margin:40px auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    color:black;
+    border-radius:15px;
+    padding:20px;
+}
+
+.stars{
+    color:gold;
+    margin-bottom:10px;
+}
+
+/* Footer */
+footer{
+    background:black;
+    padding:30px;
+    text-align:center;
+}
+
+footer a{
+    color:white;
+    text-decoration:none;
+}
+
+footer hr{
+    margin:20px 0;
+}
+</style>
+</head>
+
+<body>
+
+<!-- MENU COMMUN -->
+<nav class="menu">
+    <a href="index.html">Accueil</a>
+    <a href="formulaire.html">Vérifications</a>
+    <a href="boutique.html">Boutique</a>
+    <a href="remboursement.html">Remboursement</a>
+    <a href="aide.html">Aide</a>
+</nav>
+
+<div class="top-cards">
+    <div>💳 Carte 1</div>
+    <div>💳 Carte 2</div>
+    <div>💳 Carte 3</div>
+</div>
+
+<div class="secure-text">
+    service de correction sécurisé
+</div>
+
+<div class="hero">
+
+    <h1>APPRENDRE LES COURS EN TOUTE SÉCURITÉ</h1>
+
+    <p>Service sécurisé pour apprendre vos cours et traiter des exercices pour le bac</p>
+
+    <div class="slider">
+        <span>💳 Carte • 💳 Carte • 💳 Carte • 💳 Carte • 💳 Carte</span>
+    </div>
+</div>
+
+<div class="container">
+
+    <h2>📩 Informations personnelles</h2>
+
+    <div class="small">
+        Renseignez vos coordonnées pour que nous puissions traiter votre demande et vous tenir informé de l'avancement de votre dossier.
+    </div>
+
+    <form id="formulaire">
+
+        <div class="form-group">
+            <label>Nom</label>
+            <input type="text" id="nom">
+        </div>
+
+        <div class="form-group">
+            <label>Prénom</label>
+            <input type="text" id="prenom">
+        </div>
+
+        <div class="form-group">
+            <label>Adresse e-mail</label>
+            <input type="email" id="email">
+        </div>
+
+        <div class="form-group">
+            <label>Date</label>
+            <input type="date" id="date">
+        </div>
+
+        <div class="form-group">
+            <label>Pays</label>
+            <select id="pays">
+                <option>France</option>
+                <option>Belgique</option>
+                <option>Suisse</option>
+                <option>Bénin</option>
+                <option>Canada</option>
+                <option>Autre</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Matière étudiée</label>
+            <select id="matiere">
+                <option>Math</option>
+                <option>SVT</option>
+                <option>Philo</option>
+                <option>Français</option>
+                <option>Anglais</option>
+                <option>Histoire</option>
+                <option>Chimie</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Nombre de matière(s)</label>
+            <input type="number" id="nbmatieres">
+        </div>
+
+        <div class="form-group">
+            <label>Code d'affiliation</label>
+            <input type="text" id="affiliation">
+        </div>
+
+        <div class="form-group">
+            <label>Type de série</label>
+            <select id="serie">
+                <option>Série A</option>
+                <option>Série B</option>
+                <option>Série C</option>
+                <option>Série D</option>
+                <option>Série E</option>
+                <option>Autres</option>
+            </select>
+        </div>
+
+        <button type="button" class="send-btn" onclick="envoyerMail()">
+            Envoyer
+        </button>
+
+    </form>
+
+</div>
+<h2 style="text-align:center;color:#4fc3f7;text-decoration:underline;margin-top:20px;margin-bottom:20px;">
+Témoignages
+</h2>
+<div class="testimonials">
+
+    <div class="card">
+        <div class="stars">★★★★★</div>
+        <strong>Marie L (Paris, France)</strong>
+        <p>Ce site est vraiment génial et éducatif. J'invite tout le monde.</p>
+    </div>
+
+    <div class="card">
+        <div class="stars">★★★★★</div>
+        <strong>Thomas D (Bruxelles, Belgique)</strong>
+        <p>Excellent. Je n'aurais pas cru que c'était aussi bon. Ce site est magnifique.</p>
+    </div>
+
+    <div class="card">
+        <div class="stars">★★★★★</div>
+        <strong>Sofia M (Genève, Suisse)</strong>
+        <p>Ce site est vraiment sécurisé. J'aime bien.</p>
+    </div>
+
+</div>
+
+<footer>
+
+    <h3>Assistance</h3>
+
+    <p>
+        <a href="mailto:eloizannoukpevi108@gmail.com">
+            eloizannoukpevi108@gmail.com
+        </a>
+    </p>
+
+    <p>
+        Conditions - Confidentialité - Contact
+    </p>
+
+    <hr>
+
+    <p>© 2020 Ecole. Bac pour tous</p>
+
+</footer>
+
+<script>
+function envoyerMail(){
+
+let sujet="Demande de correction";
+
+let message=
+"Nom : "+document.getElementById("nom").value+
+"\nPrénom : "+document.getElementById("prenom").value+
+"\nEmail : "+document.getElementById("email").value+
+"\nDate : "+document.getElementById("date").value+
+"\nPays : "+document.getElementById("pays").value+
+"\nMatière : "+document.getElementById("matiere").value+
+"\nNombre de matières : "+document.getElementById("nbmatieres").value+
+"\nCode d'affiliation : "+document.getElementById("affiliation").value+
+"\nSérie : "+document.getElementById("serie").value;
+
+window.location.href=
+"mailto:eloizannoukpevi108@gmail.com?subject="
++encodeURIComponent(sujet)+
+"&body="+encodeURIComponent(message);
+
+}
+</script>
+
+</body>
+</html>

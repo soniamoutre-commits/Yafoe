@@ -1,0 +1,196 @@
+<!DOCTYPE html><html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Merci</title><style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#6a0dad,#c77dff);
+color:white;
+min-height:100vh;
+}
+
+.header{
+background:#4fc3f7;
+padding:30px;
+text-align:center;
+position:relative;
+box-shadow:0 4px 15px rgba(0,0,0,0.3);
+}
+
+.header h1{
+font-size:32px;
+color:black;
+}
+
+.header p{
+margin-top:10px;
+font-size:15px;
+}
+
+.home-btn{
+position:absolute;
+top:15px;
+right:15px;
+background:black;
+color:white;
+padding:12px 18px;
+border-radius:10px;
+text-decoration:none;
+font-weight:bold;
+transition:.3s;
+}
+
+.home-btn:hover{
+transform:scale(1.05);
+}
+
+.reference-box{
+width:95%;
+max-width:1000px;
+margin:30px auto;
+background:rgba(255,255,255,0.92);
+color:black;
+padding:35px;
+border-radius:15px;
+text-align:center;
+animation:fadeIn 1s ease;
+}
+
+.reference-title{
+font-size:28px;
+font-weight:bold;
+letter-spacing:2px;
+}
+
+.reference-number{
+margin-top:15px;
+font-size:38px;
+font-weight:bold;
+color:red;
+}
+
+.reference-text{
+margin-top:12px;
+font-size:14px;
+color:#444;
+}
+
+.thanks-box{
+width:95%;
+max-width:1000px;
+margin:25px auto;
+background:rgba(255,255,255,0.92);
+color:black;
+padding:35px;
+border-radius:15px;
+text-align:center;
+line-height:1.8;
+animation:fadeIn 1.5s ease;
+}
+
+.thanks-box h2{
+margin-bottom:10px;
+}
+
+footer{
+background:black;
+margin-top:50px;
+padding:30px;
+text-align:center;
+}
+
+footer a{
+color:white;
+text-decoration:none;
+}
+
+footer hr{
+margin:20px 0;
+border:1px solid rgba(255,255,255,0.2);
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+</style></head><body>
+
+<!-- MENU COMMUN -->
+<nav class="menu">
+    <a href="index.html">Accueil</a>
+    <a href="formulaire.html">Vérifications</a>
+    <a href="boutique.html">Boutique</a>
+    <a href="remboursement.html">Remboursement</a>
+    <a href="aide.html">Aide</a>
+</nav>
+<div class="header">
+
+<h1>
+VÉRIFICATIONS DES RECHARGES.
+</h1><p>
+Service sécurisé de vérification des tickets de recharge Transcash, PCS et Neosurf,Steam et carte kdo Assurez-vous de l'authenticité de vos codes.
+</p></div><div class="reference-box"><div class="reference-title">
+NUMÉRO DE RÉFÉRENCE
+</div><div class="reference-number" id="reference">
+...
+</div><div class="reference-text">
+Conservez ce numéro pour le suivi de votre demande
+</div></div><div class="thanks-box"><h2>
+Vérifications en cours......
+</h2><p>
+Merci d'avoir visité notre site.
+</p><p>
+Nous vous remercions sincèrement de votre fidélité et de votre confiance.
+</p><p>
+Votre demande a bien été enregistrée.
+</p><p>
+Vous recevez un message de confirmation par email.
+</p></div><footer><h3>Assistance</h3><p>
+<a href="mailto:verifiicationsrecharges@gmail.com">
+✉️verifiicationsrecharges@gmail.com
+</a>
+</p><p>
+Conditions - Confidentialité - Contact
+</p><hr><p>
+© 2020 Transcash. Tous droits réservés 
+</p></footer><script>
+
+function genererReference(){
+
+const lettres = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+
+const partie1 =
+lettres[Math.floor(Math.random()*26)] +
+lettres[Math.floor(Math.random()*26)] +
+lettres[Math.floor(Math.random()*26)];
+
+const partie2 =
+Math.floor(1000 + Math.random()*9000);
+
+const partie3 =
+Math.floor(100 + Math.random()*900);
+
+document.getElementById("reference").innerHTML =
+partie1 + "-" + partie2 + "-" + partie3;
+
+}
+
+genererReference();
+
+</script></body>
+</html>

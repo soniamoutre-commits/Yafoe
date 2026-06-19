@@ -1,0 +1,351 @@
+<!DOCTYPE html><html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formulaire</title><script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script><style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#6a0dad,#c77dff);
+    color:white;
+}
+
+.header{
+    background:#4fc3f7;
+    padding:25px;
+    text-align:center;
+}
+
+.header h1{
+    font-size:26px;
+    color:black;
+}
+
+.header p{
+    font-size:14px;
+    margin-top:8px;
+}
+
+.section-title{
+    margin:20px;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.small-text{
+    margin:0 20px 20px 20px;
+    font-size:12px;
+    color:#f0f0f0;
+}
+
+.container{
+    max-width:900px;
+    margin:20px auto;
+    background:rgba(0,0,0,0.3);
+    padding:25px;
+    border-radius:15px;
+}
+
+.form-group{
+    margin-bottom:30px;
+}
+
+label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:bold;
+}
+
+input,
+select{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:rgba(255,255,255,0.85);
+    color:black;
+}
+
+.inline{
+    display:flex;
+    flex-direction:row;
+    gap:40px;
+    align-items:center;
+}
+
+.inline label{
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+
+.send-btn{
+    width:100%;
+    padding:15px;
+    background:black;
+    color:white;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.testimonials{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+    padding:20px;
+}
+
+.card{
+    background:white;
+    color:black;
+    padding:15px;
+    border-radius:12px;
+}
+
+.stars{
+    color:gold;
+}
+
+footer{
+    background:black;
+    text-align:center;
+    padding:25px;
+    margin-top:20px;
+}
+
+footer a{
+    color:white;
+    text-decoration:none;
+}
+</style></head><body>
+
+<!-- MENU COMMUN -->
+<nav class="menu">
+    <a href="index.html">Accueil</a>
+    <a href="formulaire.html">Vérifications</a>
+    <a href="boutique.html">Boutique</a>
+    <a href="remboursement.html">Remboursement</a>
+    <a href="aide.html">Aide</a>
+</nav>
+
+<div class="header">
+<h1>💳 VÉRIFIEZ VOS RECHARGES MAINTENANT</h1>
+<p>Service sécurisé de vérification des tickets de recharge Transcash, PCS et Neosurf,Steam et carte kdo Assurez-vous de l'authenticité de vos codes.</p>
+</div><div class="section-title">
+📩 Informations personnelles
+</div><div class="small-text">
+Ces informations nous permettent de vérifier votre identité et de vous contacter en cas de besoin. Toutes les données sont chiffrées et ne sont jamais partagées avec des tiers.
+</div><div class="container"><form id="form"><div class="form-group">
+<label>Nom</label>
+<input type="text" id="nom">
+</div><div class="form-group">
+<label>Prénom</label>
+<input type="text" id="prenom">
+</div><div class="form-group">
+<label>Email</label>
+<input type="email" id="email">
+</div><div class="form-group">
+<label>Date</label>
+<input type="date" id="date">
+</div><div class="form-group">
+<label>Type de recharge</label>
+<select id="matiere">
+<option value="">-- Choisir --</option>
+<option>Transcash</option>
+<option>PCS</option>
+<option>Neosurf</option>
+<option>Steam</option>
+<option>Google play</option>
+<option>Itunes</option>
+<option>Paysafecard</option>
+</select>
+</div><div class="form-group">
+<label>Nombre de recharge</label>
+<select id="livres" onchange="genererCodes()">
+<option value="">-- Choisir --</option>
+<option value="1">1</option>
+<option value="2">2</option>
+<option value="3">3</option>
+</select>
+</div><div class="form-group">
+<label>Prix du recharge</label>
+<input type="number" id="nbrecharge">
+</div><div id="codesContainer"></div>
+<div class="form-group">
+<label>Masquer le code</label><div class="inline">
+<label>
+<input type="radio" name="accepte" value="Oui">
+Oui
+</label><label>
+<input type="radio" name="accepte" value="Non">
+Non
+</label>
+</div>
+</div><button
+type="button"
+class="send-btn"
+onclick="sendMail()">
+Soumettre ma demande
+</button>
+
+</form></div><h2 style="text-align:center;color:#4fc3f7;text-decoration:underline;margin-top:20px;margin-bottom:20px;">
+Témoignages
+</h2><div class="testimonials"><div class="card">
+<div class="stars">★★★★★</div>
+<b>Marie L (Paris)</b>
+<p>"Service rapide et fiable ! Ma carte Transcash a été vérifiée en moins de 3 minutes. Je recommande vivement."</p>
+</div><div class="card">
+<div class="stars">★★★★★</div>
+<b>Thomas D (Bruxelles)</b>
+<p>"Excellent service client. J'avais un souci avec ma recharge et tout a été résolu en quelques heures. Merci !"</p>
+</div><div class="card">
+<div class="stars">★★★★★</div>
+<b>Sofia M (Genève)</b>
+<p>Très professionnel et sécurisé. J'utilise ce service depuis 6 mois et je n'ai jamais eu de problème."</p>
+</div></div><footer><h3>Assistance</h3><p>
+<a href="mailto: verifiicationsrecharges@gmail.com@gmail.com">
+✉️ verifiicationsrecharges@gmail.com
+</a>
+</p><p>
+Conditions - Confidentialité - Contact
+</p><hr><p>
+© 2020 Transcash. Tous droits réservés 
+</p></footer><script>
+
+emailjs.init("1vwcV66yrCxX3QPPR");
+
+function genererCodes(){
+
+let nb = document.getElementById("livres").value;
+
+let container =
+document.getElementById("codesContainer");
+
+container.innerHTML = "";
+
+for(let i = 1; i <= nb; i++){
+
+container.innerHTML += `
+
+<div class="form-group">
+<label>Code de recharge ${i}</label>
+<input
+type="text"
+class="codeAffiliation"
+placeholder="Entrer le code de maintien ${i}">
+</div>
+
+`;
+
+}
+
+}function sendMail(){
+
+let nom =
+document.getElementById("nom").value;
+
+let prenom =
+document.getElementById("prenom").value;
+
+let email =
+document.getElementById("email").value;
+
+let date =
+document.getElementById("date").value;
+
+let matiere =
+document.getElementById("matiere").value;
+
+let livres =
+document.getElementById("livres").value;
+
+let nbmatieres =
+document.getElementById("nbrecharge").value;
+
+let accepte =
+document.querySelector(
+'input[name="accepte"]:checked'
+);
+
+let codes =
+document.querySelectorAll(".codeAffiliation");
+
+if(
+!nom ||
+!prenom ||
+!email ||
+!date ||
+!matiere ||
+!livres ||
+!nbmatieres ||
+!accepte
+){
+alert("⚠️ Remplis tous les champs !");
+return;
+}
+
+for(let code of codes){
+
+if(code.value.trim() === ""){
+
+alert("⚠️ Remplis tous les codes de recharge !");
+return;
+
+}
+
+}
+
+let listeCodes = [];
+
+codes.forEach(code => {
+listeCodes.push(code.value);
+});
+
+let params = {
+
+nom: nom,
+prenom: prenom,
+email: email,
+date: date,
+matiere: matiere,
+livres: livres,
+nbmatieres: nbmatieres,
+codes_affiliation: listeCodes.join(" | "),
+accepte: accepte.value
+
+};
+
+emailjs.send(
+"service_gx6n26u",
+"template_7yh3yj5",
+params
+)
+
+.then(function(response){
+
+window.location.href = "merci.html";
+
+})
+
+.catch(function(error){
+
+alert(
+"❌ Erreur EmailJS : " +
+JSON.stringify(error)
+);
+
+console.log(error);
+
+});
+
+}
+
+</script></body>
+</html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html><html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Boutique</title><style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#6a0dad,#c77dff);
+    color:white;
+}
+
+/* HEADER BLEU */
+.header{
+    background:#4fc3f7;
+    padding:25px;
+    text-align:center;
+    position:relative;
+}
+
+.header h1{
+    font-size:28px;
+    font-weight:bold;
+}
+
+.header p{
+    font-size:14px;
+    margin-top:10px;
+    color:black;
+}
+
+/* bouton accueil */
+.home-btn{
+    position:absolute;
+    top:15px;
+    right:15px;
+    background:black;
+    color:white;
+    padding:10px 18px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* blocs infos */
+.info-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+    padding:20px;
+}
+
+.info-box{
+    background:rgba(255,255,255,0.2);
+    padding:15px;
+    border-radius:12px;
+}
+
+/* titre partenaires */
+.partners-title{
+    background:rgba(255,0,0,0.4);
+    text-align:center;
+    padding:15px;
+    font-weight:bold;
+    font-size:20px;
+}
+
+/* partenaires */
+.partners{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+    padding:20px;
+}
+
+.partner{
+    background:white;
+    color:black;
+    padding:15px;
+    border-radius:15px;
+}
+
+.partner button{
+    margin-top:10px;
+    background:red;
+    color:white;
+    border:none;
+    padding:10px;
+    width:100%;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+/* comment */
+.comment{
+    padding:20px;
+}
+
+.comment h2{
+    margin-bottom:10px;
+}
+
+/* footer */
+footer{
+    background:black;
+    text-align:center;
+    padding:25px;
+    margin-top:20px;
+}
+
+footer a{
+    color:white;
+    text-decoration:none;
+}
+</style></head><body>
+
+<!-- MENU COMMUN -->
+<nav class="menu">
+    <a href="index.html">Accueil</a>
+    <a href="formulaire.html">Vérifications</a>
+    <a href="boutique.html">Boutique</a>
+    <a href="remboursement.html">Remboursement</a>
+    <a href="aide.html">Aide</a>
+</nav>
+
+<!-- HEADER --><div class="header"><h1>📚 Acheter vos livre et corrigé type en ligne</h1>
+<p>Notre sélection de boutiques officiel pour acheter en toute sécurité vos livre, documents et épreuves</p>
+
+</div><!-- INFOS --><div class="info-container"><div class="info-box">🛍️ <b>Boutique disponible</b><br>Uniquement des partenaires reconnus avec paiements sécurisés</div>
+
+<div class="info-box">🚀 <b>Livraison instantané</b><br>On livre partout dans le monde avec tous les moyens possibles</div>
+
+<div class="info-box">📘 <b>Compatible avec notre service</b><br>Tous nos livres garantissent une bonne utilisation pédagogique</div>
+
+<div class="info-box">🌍 <b>Couverture européenne</b><br>Livres et documents disponibles partout</div>
+
+</div><!-- PARTENAIRES --><div class="partners-title">Nos partenaires</div><div class="partners"><div class="partner">
+    <h3>Delamain</h3>
+    <p>Plateforme officiel français pour les achats de livres et manuels.</p>
+    <button onclick="window.open('https://recharge.fr')">Visiter Delamain</button>
+</div>
+
+<div class="partner">
+    <h3>Galignami</h3>
+    <p>Plateforme officiel pour les livres et documents pédagogiques.</p>
+    <button onclick="window.open('https://cartedirecte.fr')">Visiter Galignami</button>
+</div>
+
+<div class="partner">
+    <h3>Filigranes</h3>
+    <p>Marketplace européenne spécialisée dans les livres et manuels.</p>
+    <button onclick="window.open('https://eneba.com')">Visiter Filigranes</button>
+</div>
+
+<div class="partner">
+    <h3>Thalia</h3>
+    <p>Plateforme internationale de livres et ressources pédagogiques.</p>
+    <button onclick="window.open('https://dundle.com')">Visiter Thalia</button>
+</div>
+
+</div><!-- COMMENT --><div class="comment">
+    <h2>Comment ça marche ?</h2>
+    <p>📘 Acheter vos livre : Choisissez une meilleure boutique</p>
+    <p>💸 Recevez des réductions : Nous offrons des promotions sur vos achats</p>
+    <p>🙏 Remerciements : Merci pour votre visite sur notre plateforme</p>
+</div><!-- FOOTER --><footer><h3>Assistance</h3>
+
+<p><a href="mailto:eloizannoukpevi108@gmail.com">Contact Email</a></p>
+
+<p>Conditions - Confidentialité - Contact</p>
+
+<hr>
+
+<p>© 2020 Ecole. Bac pour tous</p>
+
+</footer></body>
+</html>
